@@ -7,373 +7,375 @@
     <title>BBC - Newspaper Page</title>
     <!-- Icon Link -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header>
-        <section>
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <img src="./assets/logo.png" alt="BBC Logo" width="100">
-            <div>
-                <a href="#">Register</a>
-                <a href="#">Sign In</a>
+    <header class="site-header">
+        <section class="header-top">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <img src="./assets/logo.png" alt="BBC Logo" width="100" class="header-logo">
+            <div class="auth-actions">
+                <a href="#" class="btn-register">Register</a>
+                <a href="#" class="btn-signin">Sign In</a>
             </div>
         </section>
-        <nav>
-            <ul>
-                <a href="#"><li>Home</li></a>
-                <a href="#"><li>News</li></a>
-                <a href="#"><li>Sport</li></a>
-                <a href="#"><li>Business</li></a>
-                <a href="#"><li>Technology</li></a>
-                <a href="#"><li>Health</li></a>
-                <a href="#"><li>Culture</li></a>
-                <a href="#"><li>Arts</li></a>
-                <a href="#"><li>Travel</li></a>
-                <a href="#"><li>Earth</li></a>
-                <a href="#"><li>Audio</li></a>
-                <a href="#"><li>Video</li></a>
-                <a href="#"><li>Live</li></a>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <a href="#" class="nav-link active"><li>Home</li></a>
+                <a href="#" class="nav-link"><li>News</li></a>
+                <a href="#" class="nav-link"><li>Sport</li></a>
+                <a href="#" class="nav-link"><li>Business</li></a>
+                <a href="#" class="nav-link"><li>Technology</li></a>
+                <a href="#" class="nav-link"><li>Health</li></a>
+                <a href="#" class="nav-link"><li>Culture</li></a>
+                <a href="#" class="nav-link"><li>Arts</li></a>
+                <a href="#" class="nav-link"><li>Travel</li></a>
+                <a href="#" class="nav-link"><li>Earth</li></a>
+                <a href="#" class="nav-link"><li>Audio</li></a>
+                <a href="#" class="nav-link"><li>Video</li></a>
+                <a href="#" class="nav-link"><li>Live</li></a>
             </ul>
         </nav>
     </header>
-    <main>
-        <section>
+    <main class="page-main">
+        <section class="hero-grid">
             <!-- left side -->
-            <section>
-                <article>
+            <section class="hero-left">
+                <article class="story-card">
                     <img src="./assets/Hegseth.webp" alt="Picture of Hegseth">
                     <h3>US House blocks bid to impeach Defence Secretary Pete Hegseth, for now</h3>
                     <p>Trump welcomes the outcome, praising Hegseth as a "Great American Patriot", but Democrats can try again next year.</p>
-                    <section>
+                    <section class="story-meta">
                         <span>24 mins ago | US & Canada</span>
                     </section>
                 </article>
-                <article>
+                <article class="story-card">
                     <img src="./assets/Thomas_Markle.webp" alt="Picture of Meghan's father Thomas Markle">
                     <h3>Meghan's father Thomas Markle back in federal custody after allegedly removing ankle monitor</h3>
                     <p>The 82-year-old was placed under house detention in Florida last week after being charged over possession of child sex abuse material.</p>
-                    <section>
+                    <section class="story-meta">
                         <span>10 mins ago | US & Canada</span>
                     </section>
                 </article>
             </section>
             <!-- center side -->
-            <section>
-                <article>
+            <section class="hero-center">
+                <article class="hero-lead">
                     <img src="./assets/Police.png" alt="Picture of the Iran police">
                     <h3>Three Iran-backed suspects plotted attacks including RAF Fairford incident, US says</h3>
                     <p>The US Department of Justice says the men were involved in a stringof plots, including a major incident near the UK airbase that is used by US armed forces.</p>
                 </article>
-                <section>
+                <section class="story-meta">
                     <span>10 hrs ago | UK</span>
                 </section>
             </section>
             <!-- right side -->
-            <section>
-                <article>
+            <section class="hero-right">
+                <article class="brief-card">
                     <h3>Kennedys sue to block Trump's arch, arguing it would cast shadow on JFK's grave</h3>
                     <p>Nine members of the political dynasty say the 250ft structure would cast a shadow on gravesites.</p>
-                    <section>
+                    <section class="story-meta">
                         <span>8 mins ago | US & Canada</span>
                     </section>
                 </article>
-                <article>
+                <article class="brief-card">
                     <h3>Dua Lipa to become first female British headliner at Coachella 2027</h3>
                     <p>The Training Season singer, Tame Impala and SZA will headline two weekends in the California desert.</p>
-                    <section>
+                    <section class="story-meta">
                         <span>8 mins ago | US & Canada</span>
                     </section>
                 </article>
-                <article>
+                <article class="brief-card">
                     <h3>Watch: Vinicius Jr's surprise message to boy who received prosthetic legs after Sudan drone strike</h3>
                     <p>Real Medrid player Vinicius Jr sent a surprise message to 13-year-old fan Zaher who lost both his legs after being hit y a drone in Khartoum, in 2024.</p>
-                    <section>
+                    <section class="story-meta">
                         <span>2 hrs ago | Africa</span>
                     </section>
                 </article>
-                <article>
+                <article class="brief-card">
                     <h3>Police told Russell Brand to leave Jemima Goldsmith's house in 2014</h3>
                     <p>Police confirm they asked Brand to leave his ex-girlfriend's house after she reported an alleged assault.</p>
-                    <section>
+                    <section class="story-meta">
                         <span>1 hrs ago | US</span>
                     </section>
                 </article>             
             </section>
         </section>
-        <aside>
-            <section>
-                <hr>
-                <h3><strong>ONLY FROM THE BBC</strong></h3>
-                <article>
+        <aside class="featured-bands">
+            <section class="only-bbc">
+                <hr class="section-rule">
+                <h3 class="section-heading"><strong>ONLY FROM THE BBC</strong></h3>
+                <article class="feature-card">
                     <img src="./assets/grandtheft.webp" alt="Grand Theft games">
                     <h3>Grand Theft Auto video games are being harnessed to make real roads safer</h3>
                     <p>Smashing and crashing their way around the fictional cities of Grand Theft Auto is all part of the fun for players. But researchers have other ideas.</p>
                 </article>
-                <article>
+                <article class="feature-card">
                     <img src="./assets/childrenInthewood.webp" alt="child in her mother bella">
                     <h3>'It blew my mind' The alarmig health effects of childbrith that never go away</h3>
                     <p>From incontinence to chronic pain, millions of women are still suffering decades later.</p>
                 </article>
             </section>
-            <section>
-                <hr>
-                <section>
-                    <section>
-                        <div>
-                            <h3><strong>Recommended Audio</strong></h3>
+            <section class="audio-section">
+                <hr class="audio-rule">
+                <section class="audio-container">
+                    <section class="audio-header">
+                        <div class="section-title-link">
+                            <h3 class="section-heading"><strong>Recommended Audio</strong></h3>
                             <i class="fa-solid fa-chevron-right"></i>
                         </div>
-                        <div>
+                        <div class="audio-controls">
                             <i class="fa-solid fa-chevron-left"></i>
                             <i class="fa-solid fa-chevron-right"></i>
                         </div>
                     </section>
-                    <section>
-                        <article>
+                    <section class="audio-grid">
+                        <article class="audio-card">
                             <img src="./assets/Hegseth and Trump.webp" alt="Hegseth and Trump picture">
-                            <p>The Global Story</p>
-                            <h3>Will Trump’s foreign policy change following the midterms?</h3>
-                            <section>
-                                <span>
+                            <p class="audio-show">The Global Story</p>
+                            <h3 class="audio-title">Will Trump’s foreign policy change following the midterms?</h3>
+                            <section class="audio-footer">
+                                <span class="audio-save">
                                     <div>
                                         <i class="fa-regular fa-bookmark"></i>
                                     </div>
                                     <p>Save</p>
                                 </span>
-                                <p>28 mins</p>
+                                <p class="audio-duration">28 mins</p>
                             </section>
                         </article>
-                        <article>
+                        <article class="audio-card">
                             <img src="./assets/Us wall.jpg" alt="US Wall picture">
-                            <p>Global News Podcast</p>
-                            <h3>US Solidier arrested in UK on suspicion of spying for Russia </h3>
-                            <section>
-                                <span>
+                            <p class="audio-show">Global News Podcast</p>
+                            <h3 class="audio-title">US Solidier arrested in UK on suspicion of spying for Russia </h3>
+                            <section class="audio-footer">
+                                <span class="audio-save">
                                     <div>
                                         <i class="fa-regular fa-bookmark"></i>
                                     </div>
                                     <p>Save</p>
                                 </span>
-                                <p>27 mins</p>
+                                <p class="audio-duration">27 mins</p>
                             </section>
                         </article>
-                        <article>
+                        <article class="audio-card">
                             <img src="./assets/witnes History.jpg" alt="US Wall picture">
-                            <p>Witness History</p>
-                            <h3>The 'guardian anger of Route 66</h3>
-                            <section>
-                                <span>
+                            <p class="audio-show">Witness History</p>
+                            <h3 class="audio-title">The 'guardian anger of Route 66</h3>
+                            <section class="audio-footer">
+                                <span class="audio-save">
                                     <div>
                                         <i class="fa-regular fa-bookmark"></i>
                                     </div>
                                     <p>Save</p>
                                 </span>
-                                <p>27 mins</p>
+                                <p class="audio-duration">27 mins</p>
                             </section>
                         </article>
-                        <article>
+                        <article class="audio-card">
                             <img src="./assets/bbc_reporter.webp" alt="bbc repoerter">
-                            <p>The Documentary Podcast</p>
-                            <h3>Ten years of progress</h3>
-                            <section>
-                                <span>
+                            <p class="audio-show">The Documentary Podcast</p>
+                            <h3 class="audio-title">Ten years of progress</h3>
+                            <section class="audio-footer">
+                                <span class="audio-save">
                                     <div>
                                         <i class="fa-regular fa-bookmark"></i>
                                     </div>
                                     <p>Save</p>
                                 </span>
-                                <p>27 mins</p>
+                                <p class="audio-duration">27 mins</p>
                             </section>
                         </article>
-                        <article>
+                        <article class="audio-card">
                             <img src="./assets/Mo Ibrahim.jpg" alt="US Wall picture">
-                            <p>The interview</p>
-                            <h3>Mo Ibrahim, philanthropist: Africa must not trade rights for development</h3>
-                            <section>
-                                <span>
+                            <p class="audio-show">The interview</p>
+                            <h3 class="audio-title">Mo Ibrahim, philanthropist: Africa must not trade rights for development</h3>
+                            <section class="audio-footer">
+                                <span class="audio-save">
                                     <div>
                                         <i class="fa-regular fa-bookmark"></i>
                                     </div>
                                     <p>Save</p>
                                 </span>
-                                <p>27 mins</p>
+                                <p class="audio-duration">27 mins</p>
                             </section>
                         </article>
-                        <article>
+                        <article class="audio-card">
                             <img src="./assets/vote.jpg" alt="US Wall picture">
-                            <p>Business Daily</p>
-                            <h3>Follow the Money: Are prediction markets the real winners of the US midteams?</h3>
-                            <section>
-                                <span>
+                            <p class="audio-show">Business Daily</p>
+                            <h3 class="audio-title">Follow the Money: Are prediction markets the real winners of the US midteams?</h3>
+                            <section class="audio-footer">
+                                <span class="audio-save">
                                     <div>
                                         <i class="fa-regular fa-bookmark"></i>
                                     </div>
                                     <p>Save</p>
                                 </span>
-                                <p>27 mins</p>
+                                <p class="audio-duration">27 mins</p>
                             </section>
                         </article>
                     </section>
                 </section>
             </section>
-            <section>
-                <hr>
-                <section>
+            <section class="spotlight-banner">
+                <hr class="section-rule">
+                <section class="spotlight-banner-inner">
                     <img src="./assets/africa woman.webp" alt="An Africa's woman" width="800">
-                    <div>
+                    <div class="spotlight-banner-content">
                         <h3>The entrepreneur betting on Africa's energy sector</h3>
                         <p>Founder and businesswoman Linda Mabhena-Olagunju explains what it takes to scale clean energy across Africa.</p>
-                        <button>Seen more</button>
+                        <button class="btn-outline">Seen more</button>
                     </div>
                 </section>
             </section>
         </aside>
-        <aside>
-            <hr>
-            <div>
-                <h3><strong>More News</strong></h3>
+        <aside class="more-news">
+            <hr class="section-rule">
+            <div class="section-title-link">
+                <h3 class="section-heading"><strong>More News</strong></h3>
                 <i class="fa-solid fa-chevron-right"></i>
             </div>
-            <section>
-                <article>
-                    <section>
+            <section class="more-news-layout">
+                <article class="more-news-main">
+                    <section class="lead-horizontal">
                         <h2>Police told Russell Brand to leave Jemima Goldsmith's house in 2014</h2>
                         <p>Police confirm they asked Brand to leave his ex-girlfriend's house after she reported an alleged assault.</p>
-                        <div>
+                        <div class="story-meta">
                             <span>4 hr age | Culture</span>
                         </div>
                         <img src="./assets/ Jemima Goldsmith's .jpg" alt="Jemina Goldsmith picture">
                     </section>
-                    <section>
-                        <article>
+                    <section class="more-news-grid">
+                        <article class="story-card">
                             <img src="./assets/Thomas_Markle.webp" alt="">
                             <h3>Thomas Markle's police mugshot
                                 Meghan's father Thomas Markle back in federal custody after allegedly removing ankle monitor</h3>
                             <p>The 82-year-old was placed under house detention in Florida last week after being charged over possession of child sex abuse material.</p>
-                            <span>11 hrs ago | US & Canada</span>
-                            <hr>
+                            <span class="story-meta-text">11 hrs ago | US & Canada</span>
+                            <hr class="card-divider">
                         </article>
-                        <article>
+                        <article class="story-card">
                             <img src="./assets/Trump.webp" alt="">
                             <h3>Judge allows Trump's $10bn defamation case against BBC to proceed</h3>
                             <p>But the court dismisses the other part of Trump's lawsuit that alleged the BBC had violated a Florida law.</p>
-                            <span>13 hrs ago | US & Canada</span>
-                            <hr>
+                            <span class="story-meta-text">13 hrs ago | US & Canada</span>
+                            <hr class="card-divider">
                         </article>
-                        <article>
+                        <article class="story-card">
                             <img src="./assets/Prince George.webp" alt="Prince George's Picture">
                             <h3>Prince George's artwork featured in Country Life magazine</h3>
                             <p>The Prince of Wales features his 13-year-old son's drawing of a bird as part of a special edition of the magazine.</p>
-                            <span>7 hrs ago | US</span>
-                            <hr>
+                            <span class="story-meta-text">7 hrs ago | US</span>
+                            <hr class="card-divider">
                         </article>
-                        <article>
+                        <article class="story-card">
                             <img src="./assets/A grizzly.webp" alt="A grizzly">
                             <h3>Four grizzly bears killed in Canada after fatal attack on mother and daughter</h3>
                             <p>The sow and her three cubs were responsible for killing Jennifer Balcarras, 48, and her daughter Selah Reed, 20, earlier this month.</p>
-                            <span>50 min ago | US & Canada</span>
-                            <hr>
+                            <span class="story-meta-text">50 min ago | US & Canada</span>
+                            <hr class="card-divider">
                         </article>
                     </section>
                 </article>
-                <aside>
-                    <article>
+                <aside class="more-news-sidebar">
+                    <article class="sidebar-card">
                         <img src="./assets/Pochettino.webp" alt="Carricka and Pochettino's picture">
                         <h3>Pochettino ready to accept Man Utd offer to replace Carrick</h3>
                         <p>Mauricio Pochettino is ready to accept an offer from Manchester United to become their next head coach.</p>
-                        <span>4 hr ago | Football</span>
-                        <hr>
+                        <span class="story-meta-text">4 hr ago | Football</span>
+                        <hr class="card-divider">
                     </article>
-                    <article>
+                    <article class="sidebar-card">
                         <h3>Nvidia hires major US law firm to investigate alleged Chinese spy affair</h3>
                         <p>The appointment was made after it emerged Jensen Huang had an affair with a woman believed to be a spy for China.</p>
-                        <span>15 hr ago | Football</span>
-                        <hr>
+                        <span class="story-meta-text">15 hr ago | Football</span>
+                        <hr class="card-divider">
                     </article>
-                    <article>
+                    <article class="sidebar-card">
                         <h3>Why Walliams' unprecedented legal battle to stay anonymous failed</h3>
                         <p>The 55-year-old was named in reports by ITV News and the Guardian on Tuesday after losing a court bid to stop allegations being made public.</p>
-                        <span>16 hr ago | UK</span>
-                        <hr>
+                        <span class="story-meta-text">16 hr ago | UK</span>
+                        <hr class="card-divider">
                     </article>
                 </aside>
             </section>
         </aside>
-        <aside>
-            <hr>
-            <h3><strong>Legacies of the ancient world</strong></h3>
-            <article>
+        <aside class="legacies-section">
+            <hr class="section-rule">
+            <h3 class="section-heading"><strong>Legacies of the ancient world</strong></h3>
+            <article class="story-card">
                 <img src="./assets/goddess.webp" alt="The picture of the goddess">
                 <h3>How the goddess Aphrodite became a controversial symbol of love and sex</h3>
                 <p>Artworks depicting the ancient Greek goddess of love and beauty, have long been branded obscene. How did she become one of the most controversial figures in the history of art?</p>
             </article>
-            <article>
+            <article class="story-card">
                 <img src="./assets/Rome.webp" alt="The picture of an Ancient Rome">
                 <h3>This metro stop is Ancient Rome's new attraction</h3>
                 <p>Construction on Rome's Metro C has uncovered spectacular Roman ruins, and its new "archaeo-stations" are giving visitors a whole new way to experience the city's ancient past.</p>
             </article>
-            <article>
+            <article class="story-card">
                 <img src="./assets/sex.jpg" alt="Image of Sex, strategy and Power">
                 <h3>'Sex, strategy and power': How women shape the plot of Homer's Odyssey</h3>
                 <p>The protagonist of the epic poem is a heroic male – but the story is shaped by the stratagems and seductions of the women, nymphs and goddesses he meets along the way.</p>
             </article>
-            <hr>
+            <hr class="thin-rule">
         </aside>
-        <aside>
-            <div>
-                <h3><strong>HEALTH</strong></h3>
+        <aside class="category-spotlight spotlight-media-left">
+            <div class="section-title-link">
+                <h3 class="section-heading"><strong>HEALTH</strong></h3>
                 <i class="fa-solid fa-chevron-right"></i>
             </div>
-            <section>
+            <section class="spotlight-card">
                  <img src="./assets/childrenInthewomb.webp" alt="child in her mother womb">
-                <article>
+                <article class="spotlight-card-body">
                     <h3>'It blew my mind'. The alarming health effects of childbirth that never go away</h3>
                     <p>From incontinence to chronic pain, millions of women are still suffering decades later.</p>
                 </article>
             </section>
         </aside>
-        <aside>
-            <div>
-                <h3><strong>WOMEN'S FOOTBAL</strong></h3>
+        <aside class="category-spotlight spotlight-media-right">
+            <div class="section-title-link">
+                <h3 class="section-heading"><strong>WOMEN'S FOOTBAL</strong></h3>
                 <i class="fa-solid fa-chevron-right"></i>
             </div>
-            <section>
-                <article>
+            <section class="spotlight-card">
+                <article class="spotlight-card-body">
                     <h3>Cast your vote for BBC Women's Footballer of the Year 2026</h3>
                     <p>Voting is now open for the BBC Women's Footballer of the Year 2026, with five players on the shortlist.</p>
                 </article>
                 <img src="./assets/woman's football.webp" alt="picture of women football players" width="800">
             </section>
-            <hr>
+            <hr class="thin-rule">
         </aside>
     </main>
-    <footer>
-        <img src="./assets/logo.png" alt="BBC Logo" width="100">
-        <nav>
-            <ul>
-                <a href="#"><li>Home</li></a>
-                <a href="#"><li>News</li></a>
-                <a href="#"><li>Sport</li></a>
-                <a href="#"><li>Business</li></a>
-                <a href="#"><li>Technology</li></a>
-                <a href="#"><li>Health</li></a>
-                <a href="#"><li>Culture</li></a>
-                <a href="#"><li>Arts</li></a>
-                <a href="#"><li>Travel</li></a>
-                <a href="#"><li>Earth</li></a>
-                <a href="#"><li>Audio</li></a>
-                <a href="#"><li>Video</li></a>
-                <a href="#"><li>Live</li></a>
+    <footer class="site-footer">
+        <img src="./assets/logo.png" alt="BBC Logo" width="100" class="footer-logo">
+        <nav class="footer-nav">
+            <ul class="footer-nav-list">
+                <a href="#" class="footer-nav-link"><li>Home</li></a>
+                <a href="#" class="footer-nav-link"><li>News</li></a>
+                <a href="#" class="footer-nav-link"><li>Sport</li></a>
+                <a href="#" class="footer-nav-link"><li>Business</li></a>
+                <a href="#" class="footer-nav-link"><li>Technology</li></a>
+                <a href="#" class="footer-nav-link"><li>Health</li></a>
+                <a href="#" class="footer-nav-link"><li>Culture</li></a>
+                <a href="#" class="footer-nav-link"><li>Arts</li></a>
+                <a href="#" class="footer-nav-link"><li>Travel</li></a>
+                <a href="#" class="footer-nav-link"><li>Earth</li></a>
+                <a href="#" class="footer-nav-link"><li>Audio</li></a>
+                <a href="#" class="footer-nav-link"><li>Video</li></a>
+                <a href="#" class="footer-nav-link"><li>Live</li></a>
             </ul>
         </nav>
-        <div>
+        <div class="language-selector">
             <p>BBC in other languages</p>
             <i class="fa-solid fa-chevron-down"></i>
         </div>
-        <hr>
-        <div>
+        <hr class="thin-rule">
+        <div class="social-row">
             <p>Follow BBC on:</p>
-            <div>
+            <div class="social-links">
                 <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
                 <a href="#"><i class="fa-brands fa-instagram"></i></a>
                 <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
@@ -382,7 +384,7 @@
                 <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
             </div>
         </div>
-        <div>
+        <div class="legal-links">
             <a href="#">Terms of Use</a>
             <a href="#">About the BBC</a>
             <a href="#">Privacy Policy</a>
@@ -395,7 +397,7 @@
             <a href="#">Content Index</a>
             <a href="#">Set Preferred Source</a>
         </div>
-        <p>Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. <b>Read about our approach to external linking.</b></p> 
+        <p class="copyright">Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external sites. <b>Read about our approach to external linking.</b></p> 
     </footer>
 </body>
 </html>
